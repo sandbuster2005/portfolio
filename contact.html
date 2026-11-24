@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+<body>
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="stylesheet" href="style.css">
 	<title>Document</title>
 </head>
-<body>
+
     <header>
         <nav class="nav">
             <ul>
@@ -16,6 +17,45 @@
             </ul>
         </nav>
     </header>
+
+
+    <section class="formulaire">
+        <br>
+        <h1> Ecrit Moi </h1>
+        <form method="post" action="#">
+            <fieldset class="IT">
+            <label class ="border" > Nom
+                <input type="text" required placeholder="Alice Dupond" >
+            </label>
+            <br>
+            <label class ="border" > Email
+                <input type="email" required placeholder="email@server" ">
+            </label>
+            <br>
+            <label class ="border" > Sujet
+                <select required >
+                    <option> Question </option>
+                    <option> Collaboration </option>
+                    <option> Stage </option>
+                    <option> Autre </option>
+                </select>
+            </label>
+            <br>
+            <label class ="border"> Message
+                <br>
+                <textarea required  ></textarea>
+            </label>
+            <br>
+            <label class ="border" > Accepter les Conditions d'envoi
+            <input type="checkbox" required >
+            </label>
+
+            </fieldset>
+            <div class ="border" >
+            <input type="submit" value="valider">
+            <input type="reset" value="reset">
+            </div>
+        </form>
 
 </body>
 </html>
