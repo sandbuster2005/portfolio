@@ -21,8 +21,10 @@ body {
     min-height: 100vh;
     padding: 3rem 1.5rem 2.5rem;
     background:
-        radial-gradient(900px 420px at 0% -10%, #042B65 20%, transparent 60%),
+        radial-gradient(900px 520px at 0% -10%, #042B65 20%, transparent 60%),
+        radial-gradient(700px 500px at 100% 105%, #042B65 20%, transparent 60%),
         var(--bg);
+
     color: var(--text);
     font-family: "Segoe UI", system-ui, sans-serif;
     line-height: 1.6;
@@ -239,7 +241,7 @@ footer {
 
 
 .formulaire {
-    max-width: 50rem;
+    max-width: 60rem;
     margin-inline: auto;
 }
 
@@ -253,12 +255,26 @@ footer {
 .border:hover input {
 border: 2px solid var(--link);
 border-radius: 8px;
+
+
+
 }
+.border input {
+    background-color: var(--chip);
+    border: 2px solid var(--line);
+    border-radius: 8px;
+    color: white;
+
+}
+
+
+
 
 .border select{
     background-color: var(--chip);
     border: 2px solid var(--line);
     border-radius: 8px;
+    color: white;
 }
 .border:hover select {
 border: 2px solid var(--link);
@@ -269,6 +285,7 @@ border-radius: 8px;
     background-color: var(--chip);
     border: 2px solid var(--line);
     border-radius: 8px;
+    color: white;
 }
 .border:hover textarea {
 border: 2px solid var(--link);
@@ -276,8 +293,26 @@ border-radius: 8px;
 }
 
 
-.border input {
-    background-color: var(--chip);
-    border: 2px solid var(--line);
-    border-radius: 8px;
+.border label{
+    display: flex;
+    margin-right: 5px;
+}
+
+.border input[type="checkbox"]{
+    display: flex;
+    appearance: None;
+    width: 20px;
+    height: 20px;
+    background-color: var(--bg);
+
+}
+
+
+.border input:checked {
+    border: None;
+}
+
+.border input:checked::after{
+    content: "✔️";
+
 }
