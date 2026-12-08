@@ -9,6 +9,11 @@
 }
 
 
+@font-face{
+    font-family: Open-Dyslexia;
+    src: url(OpenDyslexic-Regular.woff)
+}
+
 
 
 
@@ -26,7 +31,7 @@ body {
         var(--bg);
 
     color: var(--text);
-    font-family: "Segoe UI", system-ui, sans-serif;
+    font-family: Open-Dyslexia, "Segoe UI", system-ui, sans-serif;
     line-height: 1.6;
 }
 
@@ -39,7 +44,9 @@ footer {
 
 
 
-
+.nav {
+    text-transform: capitalize;
+}
 
 .nav ul {
     list-style-type: none;
@@ -76,11 +83,21 @@ footer {
 
 h1 {
     margin: 0;
-    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    font-family: Open-Dyslexia, Georgia, "Iowan Old Style", "Palatino Linotype", serif;
     font-size: clamp(2rem, 5vw, 2.8rem);
     font-weight: 500;
     letter-spacing: 0.03em;
 }
+
+ h1:hover {
+
+    text-shadow: 5px 5px var(--chip);
+}
+
+h2:hover {
+    text-shadow: 3px 3px var(--chip);
+}
+
 
 .lead {
     margin: 0.4rem 0 0;
@@ -93,7 +110,6 @@ h2 {
     color: var(--accent);
     font-size: 1rem;
     font-weight: 600;
-    font-style: italic;
     letter-spacing: 0.16em;
     text-transform: uppercase;
 }
