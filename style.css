@@ -4,6 +4,7 @@
     --muted: #b7c0cc;
     --accent: #8eb7ff;
     --chip: #1c2430;
+    --chip2: #2c3035;
     --line: #2c3644;
     --link: #0000ff;
 }
@@ -29,7 +30,6 @@ body {
         radial-gradient(900px 520px at 0% -10%, #042B65 20%, transparent 60%),
         radial-gradient(700px 500px at 100% 105%, #042B65 20%, transparent 60%),
         var(--bg);
-
     color: var(--text);
     font-family: Open-Dyslexia, "Segoe UI", system-ui, sans-serif;
     line-height: 1.6;
@@ -79,6 +79,11 @@ footer {
     cursor: default; /* remove change of cursor */
 }
 
+.nav a:active {
+    background-color: var(--chip2);
+}
+
+
 
 
 h1 {
@@ -86,7 +91,7 @@ h1 {
     font-family: Open-Dyslexia, Georgia, "Iowan Old Style", "Palatino Linotype", serif;
     font-size: clamp(2rem, 5vw, 2.8rem);
     font-weight: 500;
-    letter-spacing: 0.03em;
+    letter-spacing: 0.03rem;
 }
 
  h1:hover {
@@ -151,6 +156,7 @@ p {
     gap: 0.5rem;
 }
 
+
 .links a {
    color: var(--link);
    text-decoration: none;
@@ -160,9 +166,19 @@ p {
    background: var(--chip);
 }
 
+.links a::-ms-ticks-after{
+    content:"↗";
+}
+
 .links a:hover{
     background-color:var(--bg);
 }
+
+.links a:active {
+    background-color: var(--chip2);
+}
+
+
 
 
 .free {
@@ -185,6 +201,9 @@ p {
 
 }
 
+
+
+
 .free ol{
     margin: 0;
 
@@ -200,17 +219,28 @@ footer {
     font-size: 0.9rem;
 }
 
+
+
 .url a{
     color: var(--link);
     text-decoration: none;
     padding: 2px 5px;
 }
 
+.url a::after{
+    content:"↗";
+}
+
+
 .url a:hover{
     background-color: var(--bg);
     border-radius: 30px;
     padding: 2px 4px;
     border: 1px solid var(--line);
+}
+
+.url a:active {
+    background-color: var(--chip2);
 }
 
 .learn table{
@@ -237,6 +267,7 @@ footer {
     color: white;
     border-radius: 10px;
 }
+
 
 
 
