@@ -166,7 +166,7 @@ p {
    background: var(--chip);
 }
 
-.links a::-ms-ticks-after{
+.links a::after{
     content:"↗";
 }
 
