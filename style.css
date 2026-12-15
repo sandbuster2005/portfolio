@@ -60,11 +60,11 @@ section{
 
 
 .nav {
-    max-width: 25rem ;
+    max-width: 24rem ;
     padding-left: 20px;
     background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.1), var(--bg));
     padding-top: 10px;
-    padding-bottom: 20px;
+    padding-bottom: 10px;
     border-radius: 60px;
 
 }
