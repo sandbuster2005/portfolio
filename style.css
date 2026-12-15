@@ -97,15 +97,15 @@ section{
 }
 
 .nav .active{
-    background-color: var(--bg);
-    border: 1px solid var(--bg);
+    background-color: transparent;
+    border: 0px solid var(--bg);
     color: var(--muted);
     pointer-events: none; /*remove the possibility to click current page  */
     cursor: default; /* remove change of cursor */
 }
 
 .nav a:active {
-    background-color: var(--chip2);
+    text-decoration: None ;
 }
 
 
