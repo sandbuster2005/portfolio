@@ -1,4 +1,4 @@
-:root {
+&:root {
     --bg: #10141a;
     --text: #f2f4f7;
     --muted: #b7c0cc;
@@ -48,23 +48,26 @@ footer {
     max-width: 50rem;
     margin-inline: auto;
 }
-
-.nav {
-    padding-left: 40px;
-}
-
-
-
 section{
     background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.9), var(--bg));
     padding-top: 10px;
     padding-left: 40px;
     padding-bottom: 20px;
     border-radius: 60px;
-    margin: 10px;
+    margin: 5px;
 }
 
 
+
+.nav {
+    max-width: 25rem ;
+    padding-left: 20px;
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.1), var(--bg));
+    padding-top: 10px;
+    padding-bottom: 20px;
+    border-radius: 60px;
+
+}
 
 .nav {
     text-transform: capitalize;
@@ -75,11 +78,11 @@ section{
       margin: 0;
       padding: 0;
       display: flex;
+      align-items: center;
       gap: 0.5rem;
 
 
 }
-
 .nav a {
    color: var(--link);
    text-decoration: none;
